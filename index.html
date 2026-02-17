@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Podcasts Clasificados + Valoraciones</title>
+
+<style>
+:root{
+  --bg:#0f9cff;--bg2:#0682ff;--card:#fff;--text:#222;
+  --muted:#666;--chip:#eef6ff;--chipb:#0d6efd;
+}
+html,body{
+  margin:0;padding:0;
+  font-family:system-ui,-apple-system,Segoe UI,Roboto,Ubuntu,Arial,sans-serif;
+  background:linear-gradient(180deg,var(--bg),var(--bg2));
+  min-height:100%;
+}
+.container{max-width:1100px;margin:0 auto;padding:24px}
+header{color:#fff}
+.controls{display:flex;flex-wrap:wrap;gap:12px;margin:14px 0 8px}
+select,input{padding:8px 10px;border-radius:8px;border:1px solid #e7e7e7}
+
+.list{
+  display:grid;
+  grid-template-columns:repeat(auto-fill,minmax(280px,1fr));
+  gap:16px;margin-top:8px;list-style:none;padding:0
+}
+
+.card{
+  background:var(--card);border-radius:12px;
+  box-shadow:0 1px 3px rgba(0,0,0,.15);
+  overflow:hidden;display:flex;gap:12px;
+  padding:12px;
+}
+.card img{
+  width:72px;height:72px;border-radius:8px;
+  object-fit:cover;flex:0 0 auto
+}
+.card h3{font-size:16px;margin:0 0 6px}
+.card a{color:#0d6efd;text-decoration:none}
+.meta{font-size:12px;color:var(--muted)}
+.chip{
+  background:var(--chip);color:#0d6efd;
+  border:1px solid #cfe5ff;
+  padding:2px 8px;border-radius:999px;font-size:11px
+}
+
+.footer{color:#fff;margin-top:20px;font-size:14px}
+.count{color:#fff;margin-top:6px}
+.card p.desc{
+  margin:6px 0 0;font-size:12px;color:#444;line-height:1.35;
+  display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;
+  overflow:hidden;
+}
+
+/* ESTRELLAS */
+.rating-block { margin-top:12px; font-size:14px; }
+.rating-block label { display:block; margin-top:6px; color:#333; }
+
+.stars { display:flex; gap:5px; cursor:pointer; }
+.stars span { font-size:20px; color:#999; transition:0.1s; }
+.stars span.on { color:#ffcc00; }
+.stars span:hover { transform:scale(1.25); }
+
+/* BOTONES */
+button{
+  padding:10px 20px;
+  background:#fff;border-radius:8px;border:1px solid #ccc;
+  font-size:15px;cursor:pointer;margin-right:10px;
+}
+button:hover{background:#f0f0f0;}
+
+</style>
+</head>
+
+<body>
+<div class="container">
+
+<header>
+  <h1>Podcasts (desde JSON)</h1>
+  <p>Edita libremente las valoraciones, filtra y exporta.</p>
+</header>
+
+<!-- controles -->
+<div class="controls">
+
+  <label>Zona:
+    <select id="geo"><option value="">Todas</option></select>
+  </label>
+
+  <label>Tema:
+    <select id="tema"><option value="">Todos</option></select>
+  </label>
+
+  <label>Recomendado:
+    <select id="filtroRecomendado">
+      <option value="">Todos</option>
+      <option value="0">0+</option>
+      <option value="1">1+</option>
+      <option value="2">2+</option>
+      <option value="3">3+</option>
+      <option value="4">4+</option>
+      <option value="5">5+</option>
+      <option value="6">6</option>
+    </select>
+  </label>
+
+</div>
+
+<div class="count" id="count"></div>
+<ul class="list" id="list"></ul>
+
+<br>
+
+<!-- NOMBRE DE DESCARGA -->
+<label>Nombre del fichero:
+  <input id="nombreFichero" type="text" value="podcasts.json" style="width:260px;">
+</label>
+
+<br><br>
+
+<!-- BOTONES DE DESCARGA -->
+<button id="saveFull">Descargar JSON completo</button>
+<button id="saveFiltered">Descargar JSON filtrado</button>
+
+<div class="footer">
+  <p>Fuente: <code>podcasts.json</code></p>
+</div>
+
+</div>
+
+<script>
+const LIST = document.getElementById('list');
+const GEO = document.getElementById('geo');
+const TEMA = document.getElementById('tema');
+const FILT_REC = document.getElementById('filtroRecomendado');
+
+const COUNT = document.getElementById('count');
+const SAVE_FULL = document.getElementById('saveFull');
+const SAVE_FILTERED = document.getElementById('saveFiltered');
+const INPUT_FILENAME = document.getElementById('nombreFichero');
+
+let DATA = [];
+
+/* ---------- SISTEMA DE ESTRELLAS ---------- */
+function renderStars(container, currentValue, onChange) {
+  container.innerHTML = "";
+  for (let value = 0; value <= 6; value++) {
+    const star = document.createElement("span");
+    star.textContent = "★";
+    if (value <= currentValue) star.classList.add("on");
+
+    star.addEventListener("click", () => {
+      onChange(value);
+      renderStars(container, value, onChange);
+    });
+
+    container.appendChild(star);
+  }
+}
+
+/* ----------- RENDER TARJETAS ----------- */
+function pintar(){
+  const g = GEO.value;
+  const t = TEMA.value;
+  const r = FILT_REC.value ? Number(FILT_REC.value) : null;
+
+  LIST.innerHTML = "";
+  let visible = 0;
+
+  DATA.forEach(p=>{
+    if(g && p.geo!==g) return;
+    if(t && p.tema!==t) return;
+    if(r !== null && p.recomendado < r) return;
+
+    visible++;
+
+    const li=document.createElement('li');
+    li.className='card podcast';
+
+    const img=document.createElement('img');
+    img.src=p.image||"";
+    img.alt=p.image_alt||p.title;
+    li.appendChild(img);
+
+    const box=document.createElement('div');
+
+    const h3=document.createElement('h3');
+    if(p.link){
+      const a=document.createElement('a');
+      a.href=p.link; a.target='_blank';
+      a.textContent=p.title;
+      h3.appendChild(a);
+    } else { h3.textContent=p.title; }
+    box.appendChild(h3);
+
+    const chips=document.createElement('div');
+    chips.className='meta';
+    chips.innerHTML=`<span class="chip">${p.geo}</span> <span class="chip">${p.tema}</span>`;
+    box.appendChild(chips);
+
+    if(p.rss){
+      const r=document.createElement('div');
+      r.className='meta';
+      r.innerHTML=`<a href="${p.rss}" target="_blank">RSS</a>`;
+      box.appendChild(r);
+    }
+
+    if(p.desc_visible){
+      const d=document.createElement('p');
+      d.className='desc';
+      d.textContent=p.desc_visible;
+      box.appendChild(d);
+    }
+
+    const rating=document.createElement('div');
+    rating.className='rating-block';
+
+    const campos=[
+      ["Progre","progre"],
+      ["Democracia","democracia"],
+      ["Centralismo","centralismo"],
+      ["Feminismo","feminismo"],
+      ["Recomendado","recomendado"]
+    ];
+
+    campos.forEach(([label,field])=>{
+      const l=document.createElement('label');
+      l.textContent=label;
+      const st=document.createElement('div');
+      st.className="stars";
+      renderStars(st, p[field], (newVal)=>{ p[field] = newVal; });
+      rating.appendChild(l);
+      rating.appendChild(st);
+    });
+
+    box.appendChild(rating);
+    li.appendChild(box);
+    LIST.appendChild(li);
+  });
+
+  COUNT.textContent = `${visible} podcasts visibles`;
+}
+
+/* --------- FILTROS --------- */
+function poblarFiltros(){
+  const geos= new Set(), temas=new Set();
+  DATA.forEach(p=>{
+    if(p.geo) geos.add(p.geo);
+    if(p.tema) temas.add(p.tema);
+  });
+  [...geos].sort().forEach(v=>GEO.appendChild(new Option(v,v)));
+  [...temas].sort().forEach(v=>TEMA.appendChild(new Option(v,v)));
+}
+
+/* --------- GUARDAR JSON --------- */
+function descargarJSON(data){
+  const nombre = INPUT_FILENAME.value || "podcasts.json";
+  const blob = new Blob([JSON.stringify({podcasts:data},null,2)],{type:"application/json"});
+  const a=document.createElement("a");
+  a.href=URL.createObjectURL(blob);
+  a.download=nombre;
+  a.click();
+}
+
+SAVE_FULL.onclick = ()=> descargarJSON(DATA);
+
+SAVE_FILTERED.onclick = ()=> {
+  const g = GEO.value;
+  const t = TEMA.value;
+  const r = FILT_REC.value ? Number(FILT_REC.value) : null;
+
+  const filtrados = DATA.filter(p=>{
+    if(g && p.geo!==g) return false;
+    if(t && p.tema!==t) return false;
+    if(r !== null && p.recomendado < r) return false;
+    return true;
+  });
+
+  descargarJSON(filtrados);
+};
+
+/* --------- LOAD JSON --------- */
+fetch("podcasts.json")
+  .then(r=>r.json())
+  .then(j=>{
+    DATA = j.podcasts;
+    poblarFiltros();
+    pintar();
+  });
+
+GEO.onchange=pintar;
+TEMA.onchange=pintar;
+FILT_REC.onchange=pintar;
+
+</script>
+
+</body>
+</html>
