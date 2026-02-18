@@ -58,7 +58,7 @@
       "democracia": 0,
       "centralismo": 0,
       "feminismo": 0,
-      "recomendado": 0
+      "recomendado": 4
     },
     {
       "geo": "England",
@@ -73,7 +73,7 @@
       "democracia": 0,
       "centralismo": 0,
       "feminismo": 0,
-      "recomendado": 0
+      "recomendado": 4
     },
     {
       "geo": "Spain",
@@ -84,11 +84,11 @@
       "link": "https://www.spreaker.com/show/pistas-de-carne-cruda_1",
       "rss": "https://feeds.megaphone.fm/LAMQUINABLANDAPRODUCCIONESSL1664509583",
       "desc_visible": "Magazín independent de política, societat, cultura i música finançat pels seus oients.",
-      "progre": 0,
-      "democracia": 0,
-      "centralismo": 0,
-      "feminismo": 0,
-      "recomendado": 0
+      "progre": 6,
+      "democracia": 6,
+      "centralismo": 3,
+      "feminismo": 6,
+      "recomendado": 5
     },
     {
       "geo": "Catalunya",
@@ -99,11 +99,11 @@
       "link": "https://www.3cat.cat/3cat/catalunya-migdia/",
       "rss": "http://dinamics.ccma.cat/public/podcast/catradio/xml/9/3/podprograma1739.xml",
       "desc_visible": "Informatiu del migdia de Catalunya Ràdio amb l’actualitat del dia.",
-      "progre": 0,
-      "democracia": 0,
-      "centralismo": 0,
-      "feminismo": 0,
-      "recomendado": 0
+      "progre": 3,
+      "democracia": 5,
+      "centralismo": 1,
+      "feminismo": 5,
+      "recomendado": 4
     },
     {
       "geo": "USA",
@@ -118,7 +118,7 @@
       "democracia": 0,
       "centralismo": 0,
       "feminismo": 0,
-      "recomendado": 0
+      "recomendado": 2
     },
     {
       "geo": "USA",
@@ -133,7 +133,7 @@
       "democracia": 0,
       "centralismo": 0,
       "feminismo": 0,
-      "recomendado": 0
+      "recomendado": 2
     },
     {
       "geo": "Spain",
@@ -148,7 +148,7 @@
       "democracia": 0,
       "centralismo": 0,
       "feminismo": 0,
-      "recomendado": 0
+      "recomendado": 4
     },
     {
       "geo": "Catalunya",
@@ -159,11 +159,11 @@
       "link": "https://www.3cat.cat/3cat/ciutat-maragda/",
       "rss": "http://dinamics.ccma.cat/public/podcast/catradio/xml/7/9/podprograma1797.xml",
       "desc_visible": "Converses sobre literatura, pensament i arts amb autors i crítiques: un mapa setmanal de la cultura catalana.",
-      "progre": 0,
-      "democracia": 0,
-      "centralismo": 0,
-      "feminismo": 0,
-      "recomendado": 0
+      "progre": 6,
+      "democracia": 6,
+      "centralismo": 1,
+      "feminismo": 6,
+      "recomendado": 5
     },
     {
       "geo": "Spain",
@@ -174,11 +174,11 @@
       "link": "https://www.ivoox.com/podcast-coffee-break-senal-ruido_sq_f1172891_1.html",
       "rss": "https://feeds.ivoox.com/feed_fg_f1172891_filtro_1.xml",
       "desc_visible": "Tertúlia setmanal de científics que repassen l’actualitat de la ciència amb humor i rigor.",
-      "progre": 0,
-      "democracia": 0,
+      "progre": 3,
+      "democracia": 4,
       "centralismo": 0,
-      "feminismo": 0,
-      "recomendado": 0
+      "feminismo": 5,
+      "recomendado": 5
     },
     {
       "geo": "USA",
@@ -189,11 +189,11 @@
       "link": "https://www.npr.org/podcasts/510355/considerthis",
       "rss": "https://feeds.npr.org/510355/podcast.xml",
       "desc_visible": "En 15 minuts, els presentadors d’All Things Considered expliquen un gran tema del dia.",
-      "progre": 0,
-      "democracia": 0,
+      "progre": 4,
+      "democracia": 5,
       "centralismo": 0,
-      "feminismo": 0,
-      "recomendado": 0
+      "feminismo": 5,
+      "recomendado": 4
     },
     {
       "geo": "Spain",
@@ -204,11 +204,11 @@
       "link": "https://realinstitutoelcano.podbean.com",
       "rss": "https://feed.podbean.com/realinstitutoelcano/feed.xml",
       "desc_visible": "El podcast del Real Instituto Elcano per entendre la realitat internacional i com ens afecta.",
-      "progre": 0,
-      "democracia": 0,
-      "centralismo": 0,
-      "feminismo": 0,
-      "recomendado": 0
+      "progre": 3,
+      "democracia": 4,
+      "centralismo": 4,
+      "feminismo": 4,
+      "recomendado": 5
     },
     {
       "geo": "Catalunya",
@@ -234,11 +234,11 @@
       "link": "https://www.spain-china-foundation.org",
       "rss": "https://anchor.fm/s/8198eb04/podcast/rss",
       "desc_visible": "Claus per entendre la Xina d’avui: política, economia, tecnologia i relacions amb Espanya i Europa.",
-      "progre": 0,
-      "democracia": 0,
+      "progre": 3,
+      "democracia": 3,
       "centralismo": 0,
       "feminismo": 0,
-      "recomendado": 0
+      "recomendado": 5
     },
     {
       "geo": "Spain",
@@ -249,11 +249,11 @@
       "link": "https://www.ivoox.com/podcast-despacho-42_sq_f1842911_1.html",
       "rss": "https://feeds.ivoox.com/feed_fg_f1842911_filtro_1.xml",
       "desc_visible": "Tecnologia amb accent universitari: cultura digital i programari lliure en debat obert.",
-      "progre": 0,
-      "democracia": 0,
-      "centralismo": 0,
-      "feminismo": 0,
-      "recomendado": 0
+      "progre": 4,
+      "democracia": 5,
+      "centralismo": 1,
+      "feminismo": 5,
+      "recomendado": 5
     },
     {
       "geo": "Deutchland",
@@ -294,11 +294,11 @@
       "link": "https://elhilo.audio/",
       "rss": "https://www.omnycontent.com/d/playlist/e73c998e-6e60-432f-8610-ae210140c5b1/b9075595-43ce-4bdd-9a4c-b1ea01352a3d/e4eb1040-260e-4556-a9c7-b1ea01352a67/podcast.rss",
       "desc_visible": "Cròniques sonores sobre l’Amèrica Llatina i les seves històries, produït per Radio Ambulante Studios.",
-      "progre": 0,
-      "democracia": 0,
+      "progre": 5,
+      "democracia": 5,
       "centralismo": 0,
-      "feminismo": 0,
-      "recomendado": 0
+      "feminismo": 5,
+      "recomendado": 5
     },
     {
       "geo": "Catalunya",
@@ -324,11 +324,11 @@
       "link": "https://www.ondacero.es/podcast/programas/julia-en-la-onda/orden-mundial",
       "rss": "https://www.ondacero.es/rss/podcast/786474/podcast.xml",
       "desc_visible": "Context internacional explicat amb claredat: geopolítica, economia i societat amb EOM.",
-      "progre": 0,
-      "democracia": 0,
-      "centralismo": 0,
-      "feminismo": 0,
-      "recomendado": 0
+      "progre": 4,
+      "democracia": 4,
+      "centralismo": 3,
+      "feminismo": 4,
+      "recomendado": 5
     },
     {
       "geo": "Spain",
@@ -339,11 +339,11 @@
       "link": "https://www.ivoox.com/podcast-rickshaw-vuelta-semanal-al-mundo_sq_f11151835_1.html",
       "rss": "https://feeds.ivoox.com/feed_fg_f11151835_filtro_1.xml",
       "desc_visible": "Un viatge setmanal per l’actualitat global amb anàlisi, història i curiositats internacionals.",
-      "progre": 0,
-      "democracia": 0,
+      "progre": 5,
+      "democracia": 5,
       "centralismo": 0,
-      "feminismo": 0,
-      "recomendado": 0
+      "feminismo": 5,
+      "recomendado": 5
     },
     {
       "geo": "Catalunya",
@@ -354,11 +354,11 @@
       "link": "https://www.3cat.cat/3cat/el-suplement/",
       "rss": "http://dinamics.ccma.cat/public/podcast/catradio/xml/8/5/podprograma1358.xml",
       "desc_visible": "El cap de setmana de Catalunya Ràdio: entrevistes, cultura i històries humanes amb mirada pròpia.",
-      "progre": 0,
-      "democracia": 0,
-      "centralismo": 0,
-      "feminismo": 0,
-      "recomendado": 0
+      "progre": 3,
+      "democracia": 4,
+      "centralismo": 1,
+      "feminismo": 5,
+      "recomendado": 5
     },
     {
       "geo": "Deutchland",
@@ -369,11 +369,11 @@
       "link": "https://eleccionesenalemania.com/",
       "rss": "https://anchor.fm/s/feaedef0/podcast/rss",
       "desc_visible": "Política alemanya en espanyol: claus electorals, partits i coalicions sense tecnicismes.",
-      "progre": 0,
-      "democracia": 0,
-      "centralismo": 0,
-      "feminismo": 0,
-      "recomendado": 0
+      "progre": 5,
+      "democracia": 5,
+      "centralismo": 1,
+      "feminismo": 5,
+      "recomendado": 5
     },
     {
       "geo": "Catalunya",
@@ -384,11 +384,11 @@
       "link": "https://www.3cat.cat/3cat/en-guardia/",
       "rss": "https://dinamics.ccma.cat/public/podcast/catradio/xml/4/4/podprograma944.xml",
       "desc_visible": "Història en majúscules amb Enric Calpena: personatges, batalles i episodis clau explicats amb rigor.",
-      "progre": 0,
-      "democracia": 0,
-      "centralismo": 0,
-      "feminismo": 0,
-      "recomendado": 0
+      "progre": 3,
+      "democracia": 5,
+      "centralismo": 1,
+      "feminismo": 5,
+      "recomendado": 5
     },
     {
       "geo": "France",
@@ -399,11 +399,11 @@
       "link": "https://podcast.ausha.co/en-mode-impact",
       "rss": "https://feed.ausha.co/5rY80S2Kl6EQ",
       "desc_visible": "Emprenedoria i sostenibilitat: projectes que combinen negoci i impacte social/ambiental a França.",
-      "progre": 0,
-      "democracia": 0,
-      "centralismo": 0,
-      "feminismo": 0,
-      "recomendado": 0
+      "progre": 4,
+      "democracia": 5,
+      "centralismo": 2,
+      "feminismo": 5,
+      "recomendado": 4
     },
     {
       "geo": "Spain",
@@ -414,11 +414,11 @@
       "link": "https://rss.com/podcasts/energia-granel",
       "rss": "https://media.rss.com/energia-granel/feed.xml",
       "desc_visible": "Mercats de l’energia explicats amb dades: electricitat, gas, renovables i tarifes per decidir millor.",
-      "progre": 0,
-      "democracia": 0,
-      "centralismo": 0,
-      "feminismo": 0,
-      "recomendado": 0
+      "progre": 3,
+      "democracia": 4,
+      "centralismo": 5,
+      "feminismo": 3,
+      "recomendado": 5
     },
     {
       "geo": "France",
@@ -429,11 +429,11 @@
       "link": "http://www.radiofrance.fr/",
       "rss": "https://radiofrance-podcast.net/podcast09/35099478-7c72-4f9e-a6de-1b928400e9e5/rss_10081.xml",
       "desc_visible": "L’economia al microscopi: conceptes, conjuntura i vida quotidiana des de France Culture.",
-      "progre": 0,
-      "democracia": 0,
-      "centralismo": 0,
-      "feminismo": 0,
-      "recomendado": 0
+      "progre": 5,
+      "democracia": 5,
+      "centralismo": 2,
+      "feminismo": 5,
+      "recomendado": 5
     },
     {
       "geo": "Spain",
@@ -444,11 +444,11 @@
       "link": "https://www.epidemiaultra.org/",
       "rss": "https://anchor.fm/s/feb66260/podcast/rss",
       "desc_visible": "Crònica sonora sobre l’extrema dreta a Espanya: investigació, testimonis i context democràtic.",
-      "progre": 0,
-      "democracia": 0,
-      "centralismo": 0,
-      "feminismo": 0,
-      "recomendado": 0
+      "progre": 5,
+      "democracia": 5,
+      "centralismo": 1,
+      "feminismo": 5,
+      "recomendado": 5
     },
     {
       "geo": "USA",
@@ -459,11 +459,11 @@
       "link": "https://freakonomics.com",
       "rss": "https://feeds.simplecast.com/Y8lFbOT4",
       "desc_visible": "La cara oculta de tot: com els incentius modelen la vida, amb històries i economia aplicada.",
-      "progre": 0,
-      "democracia": 0,
+      "progre": 3,
+      "democracia": 5,
       "centralismo": 0,
-      "feminismo": 0,
-      "recomendado": 0
+      "feminismo": 5,
+      "recomendado": 5
     },
     {
       "geo": "USA",
@@ -474,11 +474,11 @@
       "link": "https://www.npr.org/podcasts/381444908/fresh-air",
       "rss": "https://feeds.npr.org/381444908/podcast.xml",
       "desc_visible": "Entrevistes en profunditat amb figures de la cultura, la ciència i l’actualitat, per Terry Gross.",
-      "progre": 0,
-      "democracia": 0,
+      "progre": 5,
+      "democracia": 5,
       "centralismo": 0,
-      "feminismo": 0,
-      "recomendado": 0
+      "feminismo": 5,
+      "recomendado": 4
     },
     {
       "geo": "USA",
@@ -493,7 +493,7 @@
       "democracia": 0,
       "centralismo": 0,
       "feminismo": 0,
-      "recomendado": 0
+      "recomendado": 4
     },
     {
       "geo": "England",
@@ -504,11 +504,11 @@
       "link": "http://www.bbc.co.uk/programmes/p02nq0gn",
       "rss": "https://podcasts.files.bbci.co.uk/p02nq0gn.rss",
       "desc_visible": "L’informatiu global de la BBC: notícies del dia amb corresponsals arreu del món.",
-      "progre": 0,
-      "democracia": 0,
-      "centralismo": 0,
-      "feminismo": 0,
-      "recomendado": 0
+      "progre": 3,
+      "democracia": 5,
+      "centralismo": 4,
+      "feminismo": 4,
+      "recomendado": 4
     },
     {
       "geo": "USA",
@@ -523,7 +523,7 @@
       "democracia": 0,
       "centralismo": 0,
       "feminismo": 0,
-      "recomendado": 0
+      "recomendado": 2
     },
     {
       "geo": "Catalunya",
@@ -534,11 +534,11 @@
       "link": "http://joanantoncatala.com",
       "rss": "https://anchor.fm/s/fbd272f0/podcast/rss",
       "desc_visible": "Astronomia i espai per a tothom amb Joan Anton Català: ciència, curiositats i grans preguntes.",
-      "progre": 0,
-      "democracia": 0,
-      "centralismo": 0,
-      "feminismo": 0,
-      "recomendado": 0
+      "progre": 5,
+      "democracia": 5,
+      "centralismo": 1,
+      "feminismo": 5,
+      "recomendado": 5
     },
     {
       "geo": "USA",
@@ -553,7 +553,7 @@
       "democracia": 0,
       "centralismo": 0,
       "feminismo": 0,
-      "recomendado": 0
+      "recomendado": 5
     },
     {
       "geo": "Spain",
@@ -564,11 +564,11 @@
       "link": "https://elordenmundial.com/",
       "rss": "https://feeds.megaphone.fm/EOM4056774943",
       "desc_visible": "Un episodi, una efemèride: esdeveniments clau explicats amb context per El Orden Mundial.",
-      "progre": 0,
-      "democracia": 0,
-      "centralismo": 0,
-      "feminismo": 0,
-      "recomendado": 0
+      "progre": 3,
+      "democracia": 3,
+      "centralismo": 3,
+      "feminismo": 5,
+      "recomendado": 3
     },
     {
       "geo": "Spain",
@@ -579,11 +579,11 @@
       "link": "https://anchor.fm/iceberg-de-valor",
       "rss": "https://anchor.fm/s/5a3536e4/podcast/rss",
       "desc_visible": "Inversió a llarg termini en espanyol: anàlisi d’empreses, tesi d’inversió i mentalitat value.",
-      "progre": 0,
-      "democracia": 0,
-      "centralismo": 0,
-      "feminismo": 0,
-      "recomendado": 0
+      "progre": 3,
+      "democracia": 3,
+      "centralismo": 3,
+      "feminismo": 3,
+      "recomendado": 5
     },
     {
       "geo": "Deutchland",
@@ -594,11 +594,11 @@
       "link": "http://www.dw.de/",
       "rss": "https://iono.fm/rss/chan/167",
       "desc_visible": "Actualitat europea explicada des d’Alemanya: política, cultura i societat en format magazín.",
-      "progre": 0,
-      "democracia": 0,
-      "centralismo": 0,
-      "feminismo": 0,
-      "recomendado": 0
+      "progre": 3,
+      "democracia": 5,
+      "centralismo": 4,
+      "feminismo": 5,
+      "recomendado": 4
     },
     {
       "geo": "Spain",
@@ -609,11 +609,11 @@
       "link": "https://joantubau.substack.com",
       "rss": "https://anchor.fm/s/e56fa118/podcast/rss",
       "desc_visible": "Economia i mercats amb mirada independent: cicles, polítiques i finances personals en castellà.",
-      "progre": 0,
-      "democracia": 0,
-      "centralismo": 0,
-      "feminismo": 0,
-      "recomendado": 0
+      "progre": 3,
+      "democracia": 3,
+      "centralismo": 4,
+      "feminismo": 3,
+      "recomendado": 4
     },
     {
       "geo": "France",
@@ -624,11 +624,11 @@
       "link": "https://www.franceculture.fr/emissions/les-chemins-de-la-philosophie/saison-27-08-2018-01-07-2019",
       "rss": "https://radiofrance-podcast.net/podcast09/35099478-7c72-4f9e-a6de-1b928400e9e5/rss_18755.xml",
       "desc_visible": "Filosofia i pensament contemporani: converses que connecten idees i actualitat.",
-      "progre": 0,
-      "democracia": 0,
-      "centralismo": 0,
-      "feminismo": 0,
-      "recomendado": 0
+      "progre": 5,
+      "democracia": 5,
+      "centralismo": 3,
+      "feminismo": 5,
+      "recomendado": 5
     },
     {
       "geo": "Spain",
@@ -639,11 +639,11 @@
       "link": "http://www.radiocable.com/lacafetera",
       "rss": "https://feeds.megaphone.fm/lacafetera",
       "desc_visible": "Anàlisi i conversa sobre política i societat amb participació de l’audiència en directe.",
-      "progre": 0,
-      "democracia": 0,
-      "centralismo": 0,
-      "feminismo": 0,
-      "recomendado": 0
+      "progre": 4,
+      "democracia": 5,
+      "centralismo": 4,
+      "feminismo": 5,
+      "recomendado": 4
     },
     {
       "geo": "France",
@@ -654,11 +654,11 @@
       "link": "http://www.radiofrance.fr/",
       "rss": "https://radiofrance-podcast.net/podcast09/35099478-7c72-4f9e-a6de-1b928400e9e5/rss_13957.xml",
       "desc_visible": "Grans preguntes de la ciència amb Étienne Klein: física, història de la ciència i pensament.",
-      "progre": 0,
-      "democracia": 0,
+      "progre": 4,
+      "democracia": 5,
       "centralismo": 0,
-      "feminismo": 0,
-      "recomendado": 0
+      "feminismo": 4,
+      "recomendado": 5
     },
     {
       "geo": "France",
@@ -669,11 +669,11 @@
       "link": "http://www.radiofrance.fr/",
       "rss": "https://radiofrance-podcast.net/podcast09/35099478-7c72-4f9e-a6de-1b928400e9e5/rss_14312.xml",
       "desc_visible": "La ciència, sense embuts: experiments, descobriments i debats explicats en francès clar.",
-      "progre": 0,
-      "democracia": 0,
+      "progre": 4,
+      "democracia": 5,
       "centralismo": 0,
-      "feminismo": 0,
-      "recomendado": 0
+      "feminismo": 5,
+      "recomendado": 4
     },
     {
       "geo": "Spain",
@@ -684,11 +684,11 @@
       "link": "https://www.revista5w.com",
       "rss": "https://anchor.fm/s/10a0b9248/podcast/rss",
       "desc_visible": "Periodisme internacional de Revista 5W: històries humanes explicades amb temps i profunditat.",
-      "progre": 0,
-      "democracia": 0,
-      "centralismo": 0,
-      "feminismo": 0,
-      "recomendado": 0
+      "progre": 5,
+      "democracia": 5,
+      "centralismo": 1,
+      "feminismo": 5,
+      "recomendado": 5
     },
     {
       "geo": "France",
@@ -699,11 +699,11 @@
       "link": "https://www.radiofrance.fr/franceculture/podcasts/le-cours-de-l-histoire",
       "rss": "https://radiofrance-podcast.net/podcast09/35099478-7c72-4f9e-a6de-1b928400e9e5/rss_10076.xml",
       "desc_visible": "Un curs d’història per entregues: èpoques, personatges i processos explicats amb especialistes.",
-      "progre": 0,
-      "democracia": 0,
+      "progre": 4,
+      "democracia": 5,
       "centralismo": 0,
-      "feminismo": 0,
-      "recomendado": 0
+      "feminismo": 5,
+      "recomendado": 5
     },
     {
       "geo": "France",
@@ -774,11 +774,11 @@
       "link": "https://www.ivoox.com/podcast-loop-infinito-by-xataka_sq_f1757774_1.html",
       "rss": "https://feeds.ivoox.com/feed_fg_f1757774_filtro_1.xml",
       "desc_visible": "Tecnologia diària en píndoles: actualitat, anàlisi i tendències de l’ecosistema Apple i més.",
-      "progre": 0,
-      "democracia": 0,
-      "centralismo": 0,
-      "feminismo": 0,
-      "recomendado": 0
+      "progre": 3,
+      "democracia": 3,
+      "centralismo": 4,
+      "feminismo": 3,
+      "recomendado": 5
     },
     {
       "geo": "Catalunya",
@@ -789,11 +789,11 @@
       "link": "https://www.3cat.cat/3cat/mapamundi/",
       "rss": "http://dinamics.ccma.cat/public/podcast/catradio/xml/6/3/podprograma836.xml",
       "desc_visible": "El món en un programa: clau internacional, corresponsals i reportatges de Catalunya Ràdio.",
-      "progre": 0,
-      "democracia": 0,
-      "centralismo": 0,
-      "feminismo": 0,
-      "recomendado": 0
+      "progre": 3,
+      "democracia": 5,
+      "centralismo": 1,
+      "feminismo": 5,
+      "recomendado": 5
     },
     {
       "geo": "USA",
@@ -804,11 +804,11 @@
       "link": "https://www.marketplace.org/",
       "rss": "https://feeds.publicradio.org/public_feeds/marketplace",
       "desc_visible": "Economia per entendre el dia: històries sobre diners, empreses i treball als EUA.",
-      "progre": 0,
-      "democracia": 0,
+      "progre": 4,
+      "democracia": 5,
       "centralismo": 0,
-      "feminismo": 0,
-      "recomendado": 0
+      "feminismo": 5,
+      "recomendado": 5
     },
     {
       "geo": "USA",
@@ -819,11 +819,11 @@
       "link": "https://www.marketplace.org/",
       "rss": "https://feeds.publicradio.org/public_feeds/marketplace-morning-report",
       "desc_visible": "El pols econòmic a trenc d’alba: mercats, ocupació i consum per començar informat.",
-      "progre": 0,
-      "democracia": 0,
+      "progre": 4,
+      "democracia": 5,
       "centralismo": 0,
-      "feminismo": 0,
-      "recomendado": 0
+      "feminismo": 5,
+      "recomendado": 5
     },
     {
       "geo": "USA",
@@ -834,11 +834,11 @@
       "link": "https://www.marketplace.org/",
       "rss": "https://feeds.publicradio.org/public_feeds/marketplace-tech",
       "desc_visible": "Tecnologia i economia digital: com la innovació afecta negocis i persones.",
-      "progre": 0,
-      "democracia": 0,
+      "progre": 4,
+      "democracia": 5,
       "centralismo": 0,
-      "feminismo": 0,
-      "recomendado": 0
+      "feminismo": 5,
+      "recomendado": 5
     },
     {
       "geo": "Spain",
@@ -864,11 +864,11 @@
       "link": null,
       "rss": "https://cuonda.com/monos-estocasticos/feed",
       "desc_visible": "Intel·ligència artificial i ciència de dades: entrevistes i debats sense fum.",
-      "progre": 0,
-      "democracia": 0,
-      "centralismo": 0,
-      "feminismo": 0,
-      "recomendado": 0
+      "progre": 2,
+      "democracia": 2,
+      "centralismo": 4,
+      "feminismo": 2,
+      "recomendado": 5
     },
     {
       "geo": "Spain",
@@ -879,11 +879,11 @@
       "link": "https://elordenmundial.com/",
       "rss": "https://feeds.megaphone.fm/EOM2256929256",
       "desc_visible": "Geopolítica i actualitat amb EOM: menys soroll i més context per entendre el planeta.",
-      "progre": 0,
-      "democracia": 0,
-      "centralismo": 0,
-      "feminismo": 0,
-      "recomendado": 0
+      "progre": 4,
+      "democracia": 5,
+      "centralismo": 3,
+      "feminismo": 5,
+      "recomendado": 5
     },
     {
       "geo": "USA",
@@ -894,11 +894,11 @@
       "link": "https://freakonomics.com",
       "rss": "https://feeds.simplecast.com/dfh_verV",
       "desc_visible": "Preguntes intel·ligents sobre la vida, la feina i la ment, amb sentit de l’humor.",
-      "progre": 0,
-      "democracia": 0,
+      "progre": 4,
+      "democracia": 5,
       "centralismo": 0,
-      "feminismo": 0,
-      "recomendado": 0
+      "feminismo": 5,
+      "recomendado": 4
     },
     {
       "geo": "USA",
@@ -909,11 +909,11 @@
       "link": "https://www.npr.org/podcasts/500005/npr-news-now",
       "rss": "https://feeds.npr.org/500005/podcast.xml",
       "desc_visible": "Butlletins informatius cada hora amb els titulars essencials de NPR.",
-      "progre": 0,
-      "democracia": 0,
+      "progre": 5,
+      "democracia": 5,
       "centralismo": 0,
-      "feminismo": 0,
-      "recomendado": 0
+      "feminismo": 5,
+      "recomendado": 4
     },
     {
       "geo": "USA",
@@ -924,11 +924,11 @@
       "link": "https://www.wnycstudios.org/podcasts/otm",
       "rss": "https://feeds.simplecast.com/o4jAFXaw",
       "desc_visible": "Com funcionen els mitjans i el discurs públic: anàlisi crític i grans històries.",
-      "progre": 0,
-      "democracia": 0,
+      "progre": 5,
+      "democracia": 5,
       "centralismo": 0,
-      "feminismo": 0,
-      "recomendado": 0
+      "feminismo": 5,
+      "recomendado": 5
     },
     {
       "geo": "Spain",
@@ -939,11 +939,11 @@
       "link": "https://www.ivoox.com/podcast-oscilador-armonico_sq_f11799533_1.html",
       "rss": "https://feeds.ivoox.com/feed_fg_f11799533_filtro_1.xml",
       "desc_visible": "Física i divulgació sense fórmules impossibles: curiositat, humor i rigor.",
-      "progre": 0,
-      "democracia": 0,
+      "progre": 4,
+      "democracia": 5,
       "centralismo": 0,
-      "feminismo": 0,
-      "recomendado": 0
+      "feminismo": 5,
+      "recomendado": 5
     },
     {
       "geo": "USA",
@@ -954,11 +954,11 @@
       "link": "https://www.siriusxm.com",
       "rss": "https://feeds.simplecast.com/rP60Wf24",
       "desc_visible": "Converses amb ments extraordinàries sobre decisions, talent i vida.",
-      "progre": 0,
-      "democracia": 0,
+      "progre": 4,
+      "democracia": 5,
       "centralismo": 0,
-      "feminismo": 0,
-      "recomendado": 0
+      "feminismo": 5,
+      "recomendado": 4
     },
     {
       "geo": "Catalunya",
@@ -969,11 +969,11 @@
       "link": "https://itnig.net/podcast",
       "rss": "https://anchor.fm/s/6f160fc/podcast/rss",
       "desc_visible": "Emprenedors al detall: producte, vendes, inversió i aprenentatges sense filtres.",
-      "progre": 0,
-      "democracia": 0,
-      "centralismo": 0,
-      "feminismo": 0,
-      "recomendado": 0
+      "progre": 3,
+      "democracia": 3,
+      "centralismo": 3,
+      "feminismo": 3,
+      "recomendado": 5
     },
     {
       "geo": "France",
@@ -984,11 +984,11 @@
       "link": "http://euradio.fr",
       "rss": "https://feeds.transistor.fm/quoi-de-neuf-en-europe",
       "desc_visible": "Què passa a Europa avui: institucions, polítiques i societat explicades a peu de carrer.",
-      "progre": 0,
-      "democracia": 0,
-      "centralismo": 0,
-      "feminismo": 0,
-      "recomendado": 0
+      "progre": 3,
+      "democracia": 5,
+      "centralismo": 2,
+      "feminismo": 5,
+      "recomendado": 3
     },
     {
       "geo": "USA",
@@ -999,11 +999,11 @@
       "link": "https://www.iheart.com/podcast/7-radio-ambulante-28457191/",
       "rss": "https://www.omnycontent.com/d/playlist/e73c998e-6e60-432f-8610-ae210140c5b1/b3c9b6e7-72ba-45c4-aff9-b1e7012d213b/092b66a8-4329-4183-bb12-b1e7012d216f/podcast.rss",
       "desc_visible": "Cròniques llatinoamericanes que semblen ficció però són reals: periodisme narratiu.",
-      "progre": 0,
-      "democracia": 0,
+      "progre": 5,
+      "democracia": 5,
       "centralismo": 0,
-      "feminismo": 0,
-      "recomendado": 0
+      "feminismo": 5,
+      "recomendado": 5
     },
     {
       "geo": "USA",
@@ -1014,11 +1014,11 @@
       "link": "https://www.radiolab.org",
       "rss": "https://feeds.simplecast.com/EmVW7VGp",
       "desc_visible": "Ciència i meravella: històries sonores que barregen curiositat, art i mètode.",
-      "progre": 0,
-      "democracia": 0,
+      "progre": 5,
+      "democracia": 5,
       "centralismo": 0,
-      "feminismo": 0,
-      "recomendado": 0
+      "feminismo": 5,
+      "recomendado": 4
     },
     {
       "geo": "Catalunya",
@@ -1029,11 +1029,11 @@
       "link": "https://www.3cat.cat/3cat/revolucio/",
       "rss": "http://dinamics.ccma.cat/public/podcast/catradio/xml/0/8/podprograma1780.xml",
       "desc_visible": "Innovació, emprenedoria i tecnologia a Catalunya: casos reals i visions de futur.",
-      "progre": 0,
-      "democracia": 0,
-      "centralismo": 0,
-      "feminismo": 0,
-      "recomendado": 0
+      "progre": 3,
+      "democracia": 5,
+      "centralismo": 1,
+      "feminismo": 5,
+      "recomendado": 5
     },
     {
       "geo": "Spain",
@@ -1044,11 +1044,11 @@
       "link": "https://www.podiumpodcast.com/saldremos-mejores/",
       "rss": "https://www.omnycontent.com/d/playlist/2446592a-b80e-4d28-a4fd-ae4c0140ac11/172ad2c5-9214-4b21-85fe-aeaa01143b70/58c58f5a-82b3-4be2-aa54-aeaa01143b82/podcast.rss",
       "desc_visible": "Actualitat amb perspectiva feminista i social: dades, entrevistes i humor àcid.",
-      "progre": 0,
-      "democracia": 0,
-      "centralismo": 0,
-      "feminismo": 0,
-      "recomendado": 0
+      "progre": 4,
+      "democracia": 5,
+      "centralismo": 2,
+      "feminismo": 6,
+      "recomendado": 5
     },
     {
       "geo": "USA",
@@ -1059,11 +1059,11 @@
       "link": "https://www.wnycstudios.org/podcasts/science-friday",
       "rss": "https://feeds.simplecast.com/h18ZIZD_",
       "desc_visible": "La ciència de la setmana explicada pels seus protagonistes: medicina, espai i medi ambient.",
-      "progre": 0,
-      "democracia": 0,
+      "progre": 4,
+      "democracia": 5,
       "centralismo": 0,
-      "feminismo": 0,
-      "recomendado": 0
+      "feminismo": 5,
+      "recomendado": 5
     },
     {
       "geo": "Spain",
@@ -1089,11 +1089,11 @@
       "link": "http://www.bbc.co.uk/programmes/p01plr2p",
       "rss": "https://podcasts.files.bbci.co.uk/p01plr2p.rss",
       "desc_visible": "La vida digital explicada per la BBC: ciberseguretat, tendències i cultura tecnològica.",
-      "progre": 0,
-      "democracia": 0,
+      "progre": 4,
+      "democracia": 5,
       "centralismo": 0,
-      "feminismo": 0,
-      "recomendado": 0
+      "feminismo": 5,
+      "recomendado": 4
     },
     {
       "geo": "USA",
@@ -1104,11 +1104,11 @@
       "link": "https://www.iheart.com/podcast/105-techstuff-26941194/",
       "rss": "https://www.omnycontent.com/d/playlist/e73c998e-6e60-432f-8610-ae210140c5b1/d02e7811-037c-4b4c-ba2d-ae2b00350ef0/659ad4ad-c26b-48a7-bb34-ae2b00350f07/podcast.rss",
       "desc_visible": "Com funcionen les tecnologies que fem servir cada dia: història, conceptes i curiositats.",
-      "progre": 0,
-      "democracia": 0,
+      "progre": 4,
+      "democracia": 5,
       "centralismo": 0,
-      "feminismo": 0,
-      "recomendado": 0
+      "feminismo": 5,
+      "recomendado": 5
     },
     {
       "geo": "USA",
@@ -1137,8 +1137,8 @@
       "progre": 0,
       "democracia": 0,
       "centralismo": 0,
-      "feminismo": 0,
-      "recomendado": 0
+      "feminismo": 5,
+      "recomendado": 4
     },
     {
       "geo": "USA",
@@ -1149,11 +1149,11 @@
       "link": "https://www.nytimes.com/the-daily",
       "rss": "https://feeds.simplecast.com/Sl5CSM3S",
       "desc_visible": "La història darrere del titular del New York Times: una gran peça al dia.",
-      "progre": 0,
-      "democracia": 0,
+      "progre": 3,
+      "democracia": 4,
       "centralismo": 0,
-      "feminismo": 0,
-      "recomendado": 0
+      "feminismo": 5,
+      "recomendado": 4
     },
     {
       "geo": "Deutchland",
@@ -1164,11 +1164,11 @@
       "link": "https://www.dw.com/en/the-dip-business-podcast/program-73931638?maca=en-podcast_the_dip-42539-xml-mrss",
       "rss": "https://rss.dw.com/xml/podcast_the_dip",
       "desc_visible": "Històries de negoci que van aprendre del sotrac: estratègies, errors i reinvencions.",
-      "progre": 0,
-      "democracia": 0,
+      "progre": 3,
+      "democracia": 5,
       "centralismo": 0,
-      "feminismo": 0,
-      "recomendado": 0
+      "feminismo": 5,
+      "recomendado": 4
     },
     {
       "geo": "USA",
@@ -1179,11 +1179,11 @@
       "link": "https://www.nytimes.com/ezra-klein-podcast",
       "rss": "https://feeds.simplecast.com/kEKXbjuJ",
       "desc_visible": "Converses llargues per pensar la política, la tecnologia i la cultura contemporània.",
-      "progre": 0,
-      "democracia": 0,
+      "progre": 4,
+      "democracia": 5,
       "centralismo": 0,
-      "feminismo": 0,
-      "recomendado": 0
+      "feminismo": 3,
+      "recomendado": 4
     },
     {
       "geo": "USA",
@@ -1194,11 +1194,11 @@
       "link": "https://www.iheart.com/podcast/1119-the-moment-with-jorge-ram-292006212",
       "rss": "https://www.omnycontent.com/d/playlist/e73c998e-6e60-432f-8610-ae210140c5b1/759cedb2-b3e2-4407-a599-b34d00fb38a6/bffd2c26-6b20-4ca7-bf31-b34d00fb3cab/podcast.rss",
       "desc_visible": "Històries i veus llatines als Estats Units: identitat, poder i comunitat.",
-      "progre": 0,
-      "democracia": 0,
+      "progre": 5,
+      "democracia": 5,
       "centralismo": 0,
-      "feminismo": 0,
-      "recomendado": 0
+      "feminismo": 5,
+      "recomendado": 4
     },
     {
       "geo": "USA",
@@ -1213,7 +1213,7 @@
       "democracia": 0,
       "centralismo": 0,
       "feminismo": 0,
-      "recomendado": 0
+      "recomendado": 4
     },
     {
       "geo": "Spain",
@@ -1224,11 +1224,11 @@
       "link": "https://www.ivoox.com/podcast-tierra-hackers_sq_f1891863_1.html",
       "rss": "https://feeds.ivoox.com/feed_fg_f1891863_filtro_1.xml",
       "desc_visible": "Ciberseguretat en espanyol: bretxes, tendències i casos explicats amb claredat.",
-      "progre": 0,
-      "democracia": 0,
-      "centralismo": 0,
-      "feminismo": 0,
-      "recomendado": 0
+      "progre": 3,
+      "democracia": 4,
+      "centralismo": 3,
+      "feminismo": 3,
+      "recomendado": 5
     },
     {
       "geo": "Spain",
@@ -1239,11 +1239,11 @@
       "link": "https://www.eldiario.es/",
       "rss": "https://www.omnycontent.com/d/playlist/554539c9-b3b2-431a-9f3a-ada4006d04a0/fdb7ac24-1c3a-4a0d-b03b-ada400b2e7a1/161b26db-5f85-42a9-abc8-ada6008a528b/podcast.rss",
       "desc_visible": "Cada dia, un tema explicat en 15 minuts per eldiario.es.",
-      "progre": 0,
-      "democracia": 0,
-      "centralismo": 0,
-      "feminismo": 0,
-      "recomendado": 0
+      "progre": 5,
+      "democracia": 5,
+      "centralismo": 2,
+      "feminismo": 5,
+      "recomendado": 5
     },
     {
       "geo": "USA",
@@ -1254,11 +1254,11 @@
       "link": "https://www.npr.org/podcasts/510318/up-first",
       "rss": "https://feeds.npr.org/510318/podcast.xml",
       "desc_visible": "Tres històries essencials per començar el dia amb NPR.",
-      "progre": 0,
-      "democracia": 0,
+      "progre": 4,
+      "democracia": 4,
       "centralismo": 0,
-      "feminismo": 0,
-      "recomendado": 0
+      "feminismo": 5,
+      "recomendado": 5
     },
     {
       "geo": "England",
@@ -1269,11 +1269,11 @@
       "link": "http://www.bbc.co.uk/programmes/p02tb8vq",
       "rss": "https://podcasts.files.bbci.co.uk/p02tb8vq.rss",
       "desc_visible": "Panorama dels negocis globals: mercats, empreses i economia internacional.",
-      "progre": 0,
-      "democracia": 0,
+      "progre": 3,
+      "democracia": 5,
       "centralismo": 0,
-      "feminismo": 0,
-      "recomendado": 0
+      "feminismo": 5,
+      "recomendado": 3
     },
     {
       "geo": "Spain",
@@ -1284,11 +1284,11 @@
       "link": "https://www.ivoox.com/podcast-base_sq_f11877708_1.html",
       "rss": null,
       "desc_visible": "Anàlisi política combativa amb to crític i sense filtres. Debats sobre poder, mitjans i democràcia a Espanya. Converses amb protagonistes i mirada pròpia.",
-      "progre": 0,
-      "democracia": 0,
-      "centralismo": 0,
-      "feminismo": 0,
-      "recomendado": 0
+      "progre": 5,
+      "democracia": 4,
+      "centralismo": 3,
+      "feminismo": 5,
+      "recomendado": 5
     },
     {
       "geo": "Catalunya",
@@ -1299,11 +1299,11 @@
       "link": "https://www.ivoox.com/podcast-l-observatori-podcast-media-cat_sq_f11688157_1.html",
       "rss": null,
       "desc_visible": "Observatori dels mitjans i del periodisme a Catalunya. Transparència, ètica i pluralitat informativa. Anàlisi i entrevistes amb mirada crítica.",
-      "progre": 0,
-      "democracia": 0,
-      "centralismo": 0,
-      "feminismo": 0,
-      "recomendado": 0
+      "progre": 5,
+      "democracia": 5,
+      "centralismo": 1,
+      "feminismo": 5,
+      "recomendado": 5
     },
     {
       "geo": "Catalunya",
@@ -1314,11 +1314,11 @@
       "link": "https://www.vilaweb.cat/podcasts/",
       "rss": null,
       "desc_visible": "Selecció de pòdcasts de VilaWeb en català. Converses, reportatges i cròniques d’actualitat cultural. Un aparador de veus i formats diversos.",
-      "progre": 0,
-      "democracia": 0,
-      "centralismo": 0,
-      "feminismo": 0,
-      "recomendado": 0
+      "progre": 5,
+      "democracia": 5,
+      "centralismo": 1,
+      "feminismo": 5,
+      "recomendado": 5
     },
     {
       "geo": "Catalunya",
@@ -1344,11 +1344,11 @@
       "link": "https://www.3cat.cat/3cat/el-suplement/seccio/la-setmana-tragica/6291/",
       "rss": null,
       "desc_visible": "Una secció per recuperar episodis clau del passat i entendre el present. Històries amb context i rigor. Memòria col·lectiva amb mirada periodística.",
-      "progre": 0,
-      "democracia": 0,
-      "centralismo": 0,
-      "feminismo": 0,
-      "recomendado": 0
+      "progre": 3,
+      "democracia": 5,
+      "centralismo": 1,
+      "feminismo": 4,
+      "recomendado": 5
     },
     {
       "geo": "Catalunya",
@@ -1359,11 +1359,11 @@
       "link": "https://www.3cat.cat/3cat/el-suplement/seccio/la-terra-es-plana/6289/",
       "rss": null,
       "desc_visible": "Ciència amb humor i esperit crític. Mites i pseudociències desmuntats amb dades. Divulgació amena per a tots els públics.",
-      "progre": 0,
-      "democracia": 0,
-      "centralismo": 0,
-      "feminismo": 0,
-      "recomendado": 0
+      "progre": 5,
+      "democracia": 5,
+      "centralismo": 1,
+      "feminismo": 5,
+      "recomendado": 5
     },
     {
       "geo": "Catalunya",
@@ -1441,7 +1441,7 @@
       "recomendado": 0
     },
     {
-      "geo": "Spain",
+      "geo": "Catalunya",
       "tema": "Sociedad",
       "image": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAACVUlEQVR4nIRTTUhUURQ+57w7pdKkrSLRcRb9GFRi1D6Jau0mW0UWUVrZLqpNbloEQhsRbVHLmE1CENkiJFoHkRvDwLGZIKhFYDkTc+/5Ou/Nm2Go0AOXe+/5+86vo1bCpPR9Kg0g6Dn7DBmnJ5WUiXhRBE+L+/IfiCe1YcKNx4Hli9kK6ThA48bsbZU13IOoJCzTbUSzH/sfrzcdxMZVCg9M47KxHG1K8CCeq4aO298OzfwUsl+K3GpsYBTS8xexY8KVDlcdS359K6NH1WPeQsmyYAGQ93aXlfmXKIsqdZosD9HDDBo01zmzi+wUJaJhh0AjppCzZApecSOKuJOYdzN0hykHJv3sM/I66+XHukNXJtAZBa6bswEFn7WQcSIN+lTEvEAIXTB44ygIYs62OQ9fIaxmavyylqGCCwYHemTyoTjn3jS5LEPeMvA8IPruBDUVkQBkIw17lekkMSacpzEzliR/UK9LCxaTmlJg5tP26g+EnXb/FtAXq/M7cvKQlaeg/p7pjjQ66+pDQt12thv6ebuXWKhE4BLHXWHtNoSb7MMdk72wI82GMpfNgSwa+PFkJlhesXCBoHssmqwZe1J5A+GvjNAHYMKsjjXtbTqtjZcG4cMzY+TtVNOU2qg5ifBWyDKD5yHYRUoX6uNAqxHLcKKUWx69Zaj3t57CxHlsUzP0u2sHn0wl+VR8+0w8ngna5pQYk8jsRmifbTASqu8DXQX0WhwU/WeZjLNmrZ7eCG1z8R7QP0q2zvmV4hGtT+eQVaknrVbckcWIuLC6P7fUus5/AAAA//+Te8adAAAABklEQVQDAElOEVOLwf9NAAAAAElFTkSuQmCC",
       "image_alt": "LA TURRA",
@@ -1449,11 +1449,11 @@
       "link": "https://open.spotify.com/show/1S81AQbdyrktHM1OS7QEWx",
       "rss": null,
       "desc_visible": "Converses refrescants sobre cultura i actualitat pop. Humor, tendències i vida quotidiana. To desenfadat i proper.",
-      "progre": 0,
-      "democracia": 0,
-      "centralismo": 0,
-      "feminismo": 0,
-      "recomendado": 0
+      "progre": 5,
+      "democracia": 5,
+      "centralismo": 1,
+      "feminismo": 5,
+      "recomendado": 5
     },
     {
       "geo": "Catalunya",
@@ -1479,11 +1479,11 @@
       "link": "https://www.radiodesvern.com/podcasts/just-sardanes/",
       "rss": null,
       "desc_visible": "Música i tradició catalana: sardanes en versió ràdio. Història, cobles i agenda dels aplecs. Un espai per als amants del ball.",
-      "progre": 0,
-      "democracia": 0,
-      "centralismo": 0,
-      "feminismo": 0,
-      "recomendado": 0
+      "progre": 4,
+      "democracia": 5,
+      "centralismo": 1,
+      "feminismo": 4,
+      "recomendado": 4
     },
     {
       "geo": "Catalunya",
@@ -1494,11 +1494,11 @@
       "link": "https://open.spotify.com/show/6hGXIT2px9DmkUkFaHL4E8",
       "rss": null,
       "desc_visible": "Periodisme d’investigació en català. Històries que incomoden i expliquen el poder. Debats amb veus crítiques i independents.",
-      "progre": 0,
-      "democracia": 0,
-      "centralismo": 0,
-      "feminismo": 0,
-      "recomendado": 0
+      "progre": 5,
+      "democracia": 5,
+      "centralismo": 1,
+      "feminismo": 5,
+      "recomendado": 5
     },
     {
       "geo": "Spain",
@@ -1513,7 +1513,7 @@
       "democracia": 0,
       "centralismo": 0,
       "feminismo": 0,
-      "recomendado": 0
+      "recomendado": 4
     }
   ]
 }
